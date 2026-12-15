@@ -2,6 +2,13 @@
 
 All notable changes to this project will be documented in this file. See [standard-version](https://github.com/conventional-changelog/standard-version) for commit guidelines.
 
+### [1.5.1](https://github.com/MapColonies/heartbeat-manager/compare/v1.5.0...v1.5.1) (2026-12-15)
+
+
+### Bug Fixes
+
+* **helm:** add mclabels to pod template labels ([#36](https://github.com/MapColonies/heartbeat-manager/issues/36)) ([4583766](https://github.com/MapColonies/heartbeat-manager/commit/4583766dc7ff27c145b84ecdca9bc23753d572c3))
+
 ## [1.5.0](https://github.com/MapColonies/heartbeat-manager/compare/v1.4.1...v1.5.0) (2024-07-29)
 
 
